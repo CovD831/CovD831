@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="184" viewBox="0 0 900 184" role="img" aria-label="Zhanxin Chen — AI / Agent Systems Engineer">
+  <defs>
+    <linearGradient id="bg-dark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#141c28"/>
+    </linearGradient>
+    <linearGradient id="accent-dark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#58a6ff"/>
+      <stop offset="55%" stop-color="#3fb950"/>
+      <stop offset="100%" stop-color="#a371f7"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="898" height="182" rx="14" fill="url(#bg-dark)" stroke="#263143" stroke-width="1.5"/>
+  <rect x="36" y="24" width="64" height="3" rx="1.5" fill="url(#accent-dark)"/>
+
+  <text x="36" y="48" fill="#8b949e" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" letter-spacing="1.2">AI / AGENT SYSTEMS ENGINEER · NUIST '27 · NANJING</text>
+  <text x="36" y="88" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="30" font-weight="700">Zhanxin Chen <tspan fill="#58a6ff" font-size="24" font-weight="600">· 陈展昕</tspan></text>
+  <text x="36" y="120" fill="#c9d1d9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="14">可验证的自治 Agent 系统 · Verifiable Autonomous Agent Systems</text>
+  <text x="36" y="148" fill="#8b949e" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5">Append-Only Event Spines · 3-State Gates · Deterministic Vertical AI</text>
+
+  <rect x="606" y="28" width="260" height="128" rx="10" fill="#0b0f15" stroke="#263143" stroke-width="1.2"/>
+  <text x="622" y="50" fill="#79c0ff" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11">// gate.verdict()</text>
+  <line x1="622" y1="60" x2="850" y2="60" stroke="#21262d" stroke-width="1"/>
+
+  <circle cx="628" cy="79" r="4" fill="#3fb950"/>
+  <text x="640" y="83" fill="#e6edf3" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="600">allow</text>
+  <text x="724" y="83" fill="#8b949e" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5">verified rerun</text>
+
+  <circle cx="628" cy="105" r="4" fill="#f85149"/>
+  <text x="640" y="109" fill="#e6edf3" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="600">deny</text>
+  <text x="724" y="109" fill="#8b949e" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5">with blockers</text>
+
+  <circle cx="628" cy="131" r="4" fill="#d29922"/>
+  <text x="640" y="135" fill="#e6edf3" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="600">unmeasured</text>
+  <text x="724" y="135" fill="#8b949e" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5">never coerced</text>
+</svg>
