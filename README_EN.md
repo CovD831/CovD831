@@ -41,8 +41,8 @@ Externalize truth into append-only event spines, mechanical verification gates &
 
 #### [dsh-secretary](https://github.com/CovD831/dsh-secretary)
 **Personal Agent Secretary, Workflow-Deposit Layer & Evaluator-First RSI Runtime (atop DSH)**
-- `238` TS modules · `94` Vitest suites (`505` tests) · `10` `DEPOSIT.md` packs · MIT
-- Kernel/Userland dual-channel workflow deposits (`allow | deny | unmeasured`), always-responsive zero-exec secretary, believable `M0–M6` memory, Two-Clock RSI (1-hop clustering / Chow router / Holdout & LOO) & read-only PixiJS v8 office
+- `246` TS modules · `95` Vitest suites (`1,002` tests) · `14` `DEPOSIT.md` packs · MIT
+- Kernel/Userland workflow deposits (`allow | deny | unmeasured`), host adversarial plan/diff review, zero-exec secretary, `M0–M6` memory, Two-Clock RSI & PixiJS v8 office
 
 </td>
 <td width="50%" valign="top">

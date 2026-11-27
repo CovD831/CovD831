@@ -41,8 +41,8 @@ Never trust self-reported agent completion — externalize truth into append-onl
 
 #### [dsh-secretary](https://github.com/CovD831/dsh-secretary)
 **DSH 之上的个人秘书、工作流沉淀层与评估器驱动 RSI 底座** · *Workflow Deposits & Evaluator-First RSI (atop DSH)*
-- `238` TS modules · `94` Vitest suites (`505` tests) · `10` `DEPOSIT.md` packs · MIT
-- Kernel/Userland 双通道工作流沉淀（`allow | deny | unmeasured`）、零执行秘书（`allow: []`）、`M0–M6` 真实感记忆、双时钟 RSI（1-Hop 聚类 / Chow 路由 / Holdout 消融）与只读 PixiJS v8 像素办公室
+- `246` TS modules · `95` Vitest suites (`1,002` tests) · `14` `DEPOSIT.md` packs · MIT
+- Kernel/Userland 双通道沉淀（`allow | deny | unmeasured`）、宿主隔离对抗计划/Diff 审查、零执行秘书、`M0–M6` 记忆与双时钟 RSI / 只读像素办公室
 
 </td>
 <td width="50%" valign="top">

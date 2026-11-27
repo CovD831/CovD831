@@ -41,8 +41,8 @@ $ cat thesis.txt
 
 #### [dsh-secretary](https://github.com/CovD831/dsh-secretary)
 **DSH 之上的个人秘书、工作流沉淀层与评估器驱动 RSI 底座**
-- `238` 个 TS 模块 · `94` 套 Vitest 测试集 (`505` 用例) · `10` 套 `DEPOSIT.md` · MIT
-- Kernel/Userland 双通道工作流沉淀（`allow | deny | unmeasured`）、时刻响应零执行秘书（`allow: []`）、`M0–M6` 真实感记忆、双时钟 RSI（1-Hop 聚类 / Chow 路由 / Holdout 消融）与只读像素办公室
+- `246` 个 TS 模块 · `95` 套 Vitest 测试集 (`1,002` 用例) · `14` 套 `DEPOSIT.md` · MIT
+- Kernel/Userland 双通道沉淀（`allow | deny | unmeasured`）、宿主对抗计划/Diff 审查、零执行秘书、`M0–M6` 记忆与双时钟 RSI / 只读像素办公室
 
 </td>
 <td width="50%" valign="top">
