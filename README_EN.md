@@ -40,9 +40,9 @@ Externalize truth into append-only event spines, mechanical verification gates &
 </a>
 
 #### [dsh-secretary](https://github.com/CovD831/dsh-secretary)
-**Governance-First Autonomous Coding Agent Harness**
-- `238` TS modules · `94` Vitest suites (`505` tests) · `10` executable deposits · MIT
-- Bitemporal `M0–M6` spine, 3-state `scope.stage` gates, zero-exec secretary (`allow: []`), statistical RSI (1-hop clustering / Chow router / Holdout ablation) & PixiJS v8 office
+**Personal Agent Secretary, Workflow-Deposit Layer & Evaluator-First RSI Runtime (atop DSH)**
+- `238` TS modules · `94` Vitest suites (`505` tests) · `10` `DEPOSIT.md` packs · MIT
+- Kernel/Userland dual-channel workflow deposits (`allow | deny | unmeasured`), always-responsive zero-exec secretary, believable `M0–M6` memory, Two-Clock RSI (1-hop clustering / Chow router / Holdout & LOO) & read-only PixiJS v8 office
 
 </td>
 <td width="50%" valign="top">

@@ -40,9 +40,9 @@ Never trust self-reported agent completion — externalize truth into append-onl
 </a>
 
 #### [dsh-secretary](https://github.com/CovD831/dsh-secretary)
-**自治 Coding Agent 治理底座与像素办公室** · *Governance-First Agent Harness*
-- `238` TS modules · `94` Vitest suites (`505` tests) · `10` executable deposits · MIT
-- `M0–M6` 双时态记忆脊、三态 `scope.stage` 事前硬闸、物理零执行秘书（`allow: []`）、统计级 RSI（1-Hop 聚类 / Chow 路由 / Holdout 消融）与 PixiJS v8 像素办公室
+**DSH 之上的个人秘书、工作流沉淀层与评估器驱动 RSI 底座** · *Workflow Deposits & Evaluator-First RSI (atop DSH)*
+- `238` TS modules · `94` Vitest suites (`505` tests) · `10` `DEPOSIT.md` packs · MIT
+- Kernel/Userland 双通道工作流沉淀（`allow | deny | unmeasured`）、零执行秘书（`allow: []`）、`M0–M6` 真实感记忆、双时钟 RSI（1-Hop 聚类 / Chow 路由 / Holdout 消融）与只读 PixiJS v8 像素办公室
 
 </td>
 <td width="50%" valign="top">
