@@ -41,7 +41,7 @@ $ cat thesis.txt
 
 #### [dsh-secretary](https://github.com/CovD831/dsh-secretary)
 **自治 Coding Agent 治理底座与像素办公室**
-- `224` 个 TS 模块 · `90` 套 Vitest 测试集 · MIT
+- `238` 个 TS 模块 · `93` 套 Vitest 测试集 · MIT
 - `M0–M6` 追加记忆脊、三态 `scope.stage` 事前硬闸、物理零执行秘书（`allow: []`）与 PixiJS v8 等轴测像素办公室
 
 </td>
@@ -53,8 +53,8 @@ $ cat thesis.txt
 
 #### [ohs-report](https://github.com/CovD831/ohs-report)
 **EHS / 职业卫生评价自动化报告引擎**
-- `49` 个 Python 模块 + `51` 个 React/TSX 前端文件 · `26` 套测试
-- `SSOT` `CanonicalProjectGraph`、`27` 张表只读标准知识库、坐标级 `TracedValue` 溯源与自动化 `.docx` 导出
+- `50` 个 Python 模块 + `51` 个 React/TSX 前端文件 · `30` 套测试 (`187` 用例)
+- `SSOT` `CanonicalProjectGraph`、`27` 张表只读标准知识库、坐标级 `TracedValue` 溯源、8 步工作台、`GraphSanitizer` 与 `AuditGate G-01..G-08`
 
 </td>
 </tr>

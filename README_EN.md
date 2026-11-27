@@ -41,8 +41,8 @@ Externalize truth into append-only event spines, mechanical verification gates &
 
 #### [dsh-secretary](https://github.com/CovD831/dsh-secretary)
 **Governance-First Autonomous Coding Agent Harness**
-- `224` TS modules · `90` Vitest suites · MIT
-- Append-only `M0–M6` spine, 3-state `scope.stage` gates, zero-exec coordinator (`allow: []`) & PixiJS v8 2:1 isometric office
+- `238` TS modules · `93` Vitest suites · MIT
+- Append-only `M0–M6` spine, 3-state `scope.stage` gates, zero-exec coordinator (`allow: []`) & single-plane 5-workspace PixiJS v8 pixel office & RSI clustering/Chow routing
 
 </td>
 <td width="50%" valign="top">
@@ -53,8 +53,8 @@ Externalize truth into append-only event spines, mechanical verification gates &
 
 #### [ohs-report](https://github.com/CovD831/ohs-report)
 **Deterministic-First EHS / OHS Evaluation Engine**
-- `49` Python modules + `51` React/TSX files · `26` test suites
-- `SSOT` `CanonicalProjectGraph`, `27`-table read-only standards KB, coordinate-level `TracedValue` provenance & `.docx` export
+- `50` Python modules + `51` React/TSX files · `30` suites (`187` tests)
+- `SSOT` `CanonicalProjectGraph`, `27`-table read-only standards KB, coordinate-level `TracedValue` provenance, 8-step workbench, `GraphSanitizer` & `AuditGate G-01..G-08`
 
 </td>
 </tr>

@@ -41,8 +41,8 @@ Never trust self-reported agent completion — externalize truth into append-onl
 
 #### [dsh-secretary](https://github.com/CovD831/dsh-secretary)
 **自治 Coding Agent 治理底座与像素办公室** · *Governance-First Agent Harness*
-- `224` TS modules · `90` Vitest suites · MIT
-- `M0–M6` 追加记忆脊、三态 `scope.stage` 事前硬闸、物理零执行秘书（`allow: []`）与 PixiJS v8 2:1 等轴测像素办公室
+- `238` TS modules · `93` Vitest suites · MIT
+- `M0–M6` 追加记忆脊、三态 `scope.stage` 事前硬闸、物理零执行秘书（`allow: []`）与 5 工作区单平面 PixiJS v8 像素办公室与 RSI 在线聚类
 
 </td>
 <td width="50%" valign="top">
@@ -53,8 +53,8 @@ Never trust self-reported agent completion — externalize truth into append-onl
 
 #### [ohs-report](https://github.com/CovD831/ohs-report)
 **EHS / 职业卫生评价自动化报告引擎** · *Deterministic-First Engineering Engine*
-- `49` Python modules + `51` React/TSX files · `26` test suites
-- `SSOT` `CanonicalProjectGraph`、`27` 张表只读标准知识库、坐标级 `TracedValue` 溯源与自动化 `.docx` 导出
+- `50` Python modules + `51` React/TSX files · `30` suites (`187` tests)
+- `SSOT` `CanonicalProjectGraph`、`27` 张表只读标准知识库、坐标级 `TracedValue` 溯源、8 步工作台、`GraphSanitizer` 与 `AuditGate G-01..G-08`
 
 </td>
 </tr>
