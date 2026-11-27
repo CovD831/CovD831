@@ -41,8 +41,8 @@ Never trust self-reported agent completion — externalize truth into append-onl
 
 #### [dsh-secretary](https://github.com/CovD831/dsh-secretary)
 **自治 Coding Agent 治理底座与像素办公室** · *Governance-First Agent Harness*
-- `238` TS modules · `93` Vitest suites · MIT
-- `M0–M6` 追加记忆脊、三态 `scope.stage` 事前硬闸、物理零执行秘书（`allow: []`）与 5 工作区单平面 PixiJS v8 像素办公室与 RSI 在线聚类
+- `238` TS modules · `94` Vitest suites (`505` tests) · `10` executable deposits · MIT
+- `M0–M6` 双时态记忆脊、三态 `scope.stage` 事前硬闸、物理零执行秘书（`allow: []`）、统计级 RSI（1-Hop 聚类 / Chow 路由 / Holdout 消融）与 PixiJS v8 像素办公室
 
 </td>
 <td width="50%" valign="top">
@@ -53,8 +53,8 @@ Never trust self-reported agent completion — externalize truth into append-onl
 
 #### [ohs-report](https://github.com/CovD831/ohs-report)
 **EHS / 职业卫生评价自动化报告引擎** · *Deterministic-First Engineering Engine*
-- `50` Python modules + `51` React/TSX files · `30` suites (`187` tests)
-- `SSOT` `CanonicalProjectGraph`、`27` 张表只读标准知识库、坐标级 `TracedValue` 溯源、8 步工作台、`GraphSanitizer` 与 `AuditGate G-01..G-08`
+- `50` Python + `51` React/TSX files · `30` suites (`187` tests) · `27`-table KB (`14,970` rows)
+- `CanonicalProjectGraph` SSOT、隐蔽产害雷达、`GBZ/T 298/223` 算子、`G-01..G-14` + `CG-01..CG-07` 防幻觉门禁、去 AI 味总工润色与 3 道 `HTTP 409` 签批锁
 
 </td>
 </tr>

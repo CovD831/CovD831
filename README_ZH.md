@@ -41,8 +41,8 @@ $ cat thesis.txt
 
 #### [dsh-secretary](https://github.com/CovD831/dsh-secretary)
 **自治 Coding Agent 治理底座与像素办公室**
-- `238` 个 TS 模块 · `93` 套 Vitest 测试集 · MIT
-- `M0–M6` 追加记忆脊、三态 `scope.stage` 事前硬闸、物理零执行秘书（`allow: []`）与 PixiJS v8 等轴测像素办公室
+- `238` 个 TS 模块 · `94` 套 Vitest 测试集 (`505` 用例) · `10` 个可执行 Deposit · MIT
+- `M0–M6` 双时态记忆脊、三态 `scope.stage` 事前硬闸、物理零执行秘书（`allow: []`）、统计级 RSI（1-Hop 聚类 / Chow 路由 / Holdout 消融）与 PixiJS v8 像素办公室
 
 </td>
 <td width="50%" valign="top">
@@ -53,8 +53,8 @@ $ cat thesis.txt
 
 #### [ohs-report](https://github.com/CovD831/ohs-report)
 **EHS / 职业卫生评价自动化报告引擎**
-- `50` 个 Python 模块 + `51` 个 React/TSX 前端文件 · `30` 套测试 (`187` 用例)
-- `SSOT` `CanonicalProjectGraph`、`27` 张表只读标准知识库、坐标级 `TracedValue` 溯源、8 步工作台、`GraphSanitizer` 与 `AuditGate G-01..G-08`
+- `50` 个 Python + `51` 个 React/TSX 文件 · `30` 套测试 (`187` 用例) · `27` 张表标准库 (`14,970` 行)
+- `CanonicalProjectGraph` 一源多报、隐蔽产害雷达、`GBZ/T 298/223` 算子、`G-01..G-14` + `CG-01..CG-07` 防幻觉门禁、总工去 AI 味与 3 道 `HTTP 409` 签批锁
 
 </td>
 </tr>

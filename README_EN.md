@@ -41,8 +41,8 @@ Externalize truth into append-only event spines, mechanical verification gates &
 
 #### [dsh-secretary](https://github.com/CovD831/dsh-secretary)
 **Governance-First Autonomous Coding Agent Harness**
-- `238` TS modules · `93` Vitest suites · MIT
-- Append-only `M0–M6` spine, 3-state `scope.stage` gates, zero-exec coordinator (`allow: []`) & single-plane 5-workspace PixiJS v8 pixel office & RSI clustering/Chow routing
+- `238` TS modules · `94` Vitest suites (`505` tests) · `10` executable deposits · MIT
+- Bitemporal `M0–M6` spine, 3-state `scope.stage` gates, zero-exec secretary (`allow: []`), statistical RSI (1-hop clustering / Chow router / Holdout ablation) & PixiJS v8 office
 
 </td>
 <td width="50%" valign="top">
@@ -53,8 +53,8 @@ Externalize truth into append-only event spines, mechanical verification gates &
 
 #### [ohs-report](https://github.com/CovD831/ohs-report)
 **Deterministic-First EHS / OHS Evaluation Engine**
-- `50` Python modules + `51` React/TSX files · `30` suites (`187` tests)
-- `SSOT` `CanonicalProjectGraph`, `27`-table read-only standards KB, coordinate-level `TracedValue` provenance, 8-step workbench, `GraphSanitizer` & `AuditGate G-01..G-08`
+- `50` Python + `51` React/TSX files · `30` suites (`187` tests) · `27`-table KB (`14,970` rows)
+- `CanonicalProjectGraph` SSOT, Hidden Hazard Radar, `GBZ/T 298/223` calculators, `G-01..G-14` + `CG-01..CG-07` anti-hallucination gates & 3 `HTTP 409` sign-off locks
 
 </td>
 </tr>
