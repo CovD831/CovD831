@@ -77,14 +77,14 @@ Externalize truth into append-only event spines, mechanical verification gates &
 </td>
 <td width="50%" valign="top">
 
-<a href="https://github.com/CovD831/AutoResearch">
-  <img src="./assets/autoresearch-ui-preview.png" width="100%" alt="AutoResearch workspace & evidence UI" />
+<a href="https://github.com/CovD831/mac-remote-mcp">
+  <img src="https://raw.githubusercontent.com/CovD831/mac-remote-mcp/main/docs/screenshots/01-setup-wizard.png" width="100%" alt="Mac Remote MCP setup wizard" />
 </a>
 
-#### [AutoResearch](https://github.com/CovD831/AutoResearch)
-**Evidence-Bounded Multi-Agent Research Workflow**
-- `149` Python modules · `92` test files · `134` commits
-- Strictly 5 LangGraph business agents bounded by deterministic `L0–L4` evidence gates & gap-honest drafting
+#### [mac-remote-mcp](https://github.com/CovD831/mac-remote-mcp)
+**MCP server that lets Gemini Web/Mobile remote-control your Mac**
+- `24` MCP tools · `OAuth 2.1` · TypeScript + native SwiftUI menu-bar app
+- Three local approval modes, async task queue + Gmail wake-up + workspace handoff; two-way use: web drives the Mac / local Antigravity delegates to web Gemini, Drive for large files & backup
 
 </td>
 </tr>
@@ -106,7 +106,7 @@ Externalize truth into append-only event spines, mechanical verification gates &
     <a href="https://github.com/CovD831/dsh-secretary">dsh-secretary</a> ·
     <a href="https://github.com/CovD831/ohs-report">ohs-report</a> ·
     <a href="https://github.com/CovD831/biofield">biofield</a> ·
-    <a href="https://github.com/CovD831/AutoResearch">AutoResearch</a> ·
+    <a href="https://github.com/CovD831/mac-remote-mcp">mac-remote-mcp</a> ·
     <a href="./README.md">Bilingual</a> ·
     <a href="./README_ZH.md">简体中文</a>
   </samp>

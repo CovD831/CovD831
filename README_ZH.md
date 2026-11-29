@@ -77,14 +77,14 @@ $ cat thesis.txt
 </td>
 <td width="50%" valign="top">
 
-<a href="https://github.com/CovD831/AutoResearch">
-  <img src="./assets/autoresearch-ui-preview.png" width="100%" alt="AutoResearch 科研工作台与证据视图" />
+<a href="https://github.com/CovD831/mac-remote-mcp">
+  <img src="https://raw.githubusercontent.com/CovD831/mac-remote-mcp/main/docs/screenshots/01-setup-wizard.png" width="100%" alt="Mac Remote MCP 配置向导" />
 </a>
 
-#### [AutoResearch](https://github.com/CovD831/AutoResearch)
-**证据门禁约束的 LangGraph 多 Agent 科研流**
-- `149` 个 Python 模块 · `92` 套测试 · `134` 次独立提交
-- 严格五业务 Agent 分工、确定性 `L0–L4` 证据门禁与不可越级拒绝策略、缺实验数据诚实标缺口
+#### [mac-remote-mcp](https://github.com/CovD831/mac-remote-mcp)
+**让 Gemini 网页 / 手机端远程控制 Mac 的 MCP 服务**
+- `24` 个 MCP 工具 · `OAuth 2.1` · TypeScript + SwiftUI 菜单栏 App
+- 三档本地审批、异步任务队列 + Gmail 唤醒 + 工作区续接；网页端下任务改本地 / 本地 Antigravity 委派网页端，Drive 中转大文件与备份
 
 </td>
 </tr>
@@ -106,7 +106,7 @@ $ cat thesis.txt
     <a href="https://github.com/CovD831/dsh-secretary">dsh-secretary</a> ·
     <a href="https://github.com/CovD831/ohs-report">ohs-report</a> ·
     <a href="https://github.com/CovD831/biofield">biofield</a> ·
-    <a href="https://github.com/CovD831/AutoResearch">AutoResearch</a> ·
+    <a href="https://github.com/CovD831/mac-remote-mcp">mac-remote-mcp</a> ·
     <a href="./README.md">中英双语</a> ·
     <a href="./README_EN.md">English</a>
   </samp>
